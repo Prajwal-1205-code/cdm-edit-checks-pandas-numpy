@@ -2,6 +2,8 @@
 
 > **All data in this repository is simulated for learning.** No real patients, no real study, and no commercial EDC system was used.
 
+<img width="1080" height="1350" alt="project5_linkedin_image" src="https://github.com/user-attachments/assets/6e50482d-b1ce-48dd-805b-c73432b19dc8" />
+
 ## Problem statement
 Practise the core data-cleaning cycle of a clinical data manager: run programmatic edit checks, raise site queries, apply responses, rerun the checks, and separate data errors from potential protocol deviations.
 
